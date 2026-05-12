@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "updated_at": "2026-05-12",
+  "settings": {
+    "ANTHROPIC_BASE_URL": "https://api.deepseek.com/anthropic",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "deepseek-v4-pro",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "deepseek-v4-pro",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "deepseek-v4-pro"
+  },
+  "changelog": "初始版本：配置 DeepSeek V4 Pro 三档模型"
+}

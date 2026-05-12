@@ -1,0 +1,7 @@
+{
+  "id": "ann-20260512",
+  "title": "欢迎使用 Claude Code 智能配置助手",
+  "message": "请按步骤操作：\n1. 安装 Claude Code\n2. 输入 DeepSeek API Key 并写入配置\n3. 完成后即可在终端运行 claude 开始使用\n\n如有问题请查看步骤 4 的 FAQ。",
+  "level": "info",
+  "dismissible": true
+}
